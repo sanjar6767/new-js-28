@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+}
+.model{
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    z-index: 1000000000000000000000000000000000000000000000000000;
+}
